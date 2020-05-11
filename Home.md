@@ -2,9 +2,11 @@
 This guide is intended for publishers who want to integrate the AntiAddictionSystem.
 
 ## 1.1 Prerequisites
-- 使用 Xcode 10.0 或更高版本。
-- 使用 iOS 8.0 或更高版本。
-- 在 info.plist 中添加如下ID,获取方式请咨询产品。
+- Xcode 10 or higher
+- iOS 8.0 or higher
+- Add the following parameters into the info.plist. You can find the info.plist in your Xcode project.
+
+`warning: You can contact PM for all of these IDs .`
    ```
     <key>gamecode</key>
 	<string>123</string>
